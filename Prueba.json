@@ -1,0 +1,84 @@
+{
+    "Peliculas": [
+        {
+            "Nombre": "4 Fantasticos",
+            "Genero": "Ciencia Ficcion",
+            "Año": 2005,
+            "Director": "Tim Story"
+        },
+        {
+            "Nombre": "Spiderman",
+            "Genero": "Ciencia Ficcion",
+            "Año": 2002,
+            "Director": "Sam Raimi"
+        },
+        {
+            "Nombre": "Batman",
+            "Genero": "Ciencia Ficcion",
+            "Año": 2005,
+            "Director": "Christopher Nolan"
+        },
+        {
+            "Nombre": "Iron Man",
+            "Genero": "Ciencia Ficcion",
+            "Año": 2008,
+            "Director": "Jon Favreau"
+        },
+        {
+            "Nombre": "Hasta el Ultimo Hombre",
+            "Genero": "Drama",
+            "Año": 2011,
+            "Director": "Joe Johnston"
+        },
+        {
+            "Nombre": "El Pianista",
+            "Genero": "Drama",
+            "Año": 2002,
+            "Director": "Roman Polanski"
+        },
+        {
+            "Nombre": "El Discurso del Rey",
+            "Genero": "Drama",
+            "Año": 2010,
+            "Director": "Tom Hooper"
+        },
+        {
+            "Nombre": "La Lista de Schindler",
+            "Genero": "Drama",
+            "Año": 1993,
+            "Director": "Steven Spielberg"
+        }
+    ],
+    "Personas": [
+        {
+            "Nombre": "Juan Pérez",
+            "Edad": 30,
+            "Telefono": "555-1234"
+        },
+        {
+            "Nombre": "Irene Brandán",
+            "Edad": 16,
+            "Telefono": "555-5678"
+        },
+        {
+            "Nombre": "Lautaro Brandán",
+            "Edad": 21,
+            "Telefono": "555-8765"
+        },
+        {
+            "Nombre": "Maria Lopez",
+            "Edad": 28,
+            "Telefono": "555-4321"
+        },
+        {
+            "Nombre": "Carlos Gomez",
+            "Edad": 35,
+            "Telefono": "555-9876"
+        },
+        {
+            "Nombre": "Ana Martinez",
+            "Edad": 22,
+            "Telefono": "555-6543"
+        }
+    ]
+}

@@ -1,0 +1,26 @@
+[
+    {"Nombre": "Juan Pérez", 
+    "Edad": 30, 
+    "Telefono": "555-1234"
+    },
+    {"Nombre": "Irene Brandán", 
+    "Edad": 16, 
+    "Telefono": "555-5678"
+    },
+    {"Nombre": "Lautaro Brandán", 
+    "Edad": 21, 
+    "Telefono": "555-8765"
+    },
+    {"Nombre": "Maria Lopez", 
+    "Edad": 28, 
+    "Telefono": "555-4321"
+    },
+    {"Nombre": "Carlos Gomez", 
+    "Edad": 35, 
+    "Telefono": "555-9876"
+    },
+    {"Nombre": "Ana Martinez", 
+    "Edad": 22,
+    "Telefono": "555-6543"
+    }
+]
